@@ -9,6 +9,12 @@
 - **组织方式**：每个技能以 `SKILL.md` 为入口（frontmatter 中含 `name` / `description`），附带 `references/`、`scripts/`、模板等资源文件
 - **性质**：个人存档 / 逆向学习用途，非官方发布，未经任何内容修改
 
+## 来源截图
+
+导出时的原始对话记录（技能库打包为 zip 后从豆包容器中取出）：
+
+![doubao skills dump screenshot](assets/doubao-dump-screenshot.png)
+
 ## 目录结构
 
 ```
